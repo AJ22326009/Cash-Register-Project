@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang='en'>
+  <head>
+    <title>Cash Register</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta charset="utf-8">
+    <link rel='stylesheet' href='./styles.css'>
+  </head>
+  <body>
+    <main>
+      <h1 class='title'>Cash Register Project</h1>
+      <div id='change-due' class='change-due'></div>
+      <form class='form' id='form'>
+        <label class='label' for='cash'>Enter Cash from customer</label>
+        <input type='number' step="0.01" id='cash' class='cash'>
+        <button id='purchase-btn' type='submit' class='purchase-btn'>Purchase</button>
+      </form>
+      <div class='shop'>
+        <p class='cost'>Price: $1.87</p>
+        <p class='cid-title'>Change in Drawer</p>
+        <div class='cash-in-drawer' id='cash-in-drawer'>
+          
+          
+        </div>
+      </div>
+    </main>
+    <script src='./script.js'></script>
+  </body>
+</html>
