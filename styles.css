@@ -1,0 +1,80 @@
+body{
+  background-color: rgb(100,50,100);
+  color: white;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+*{
+  font-family: Arial, sans-serif;
+}
+
+main{
+  width: 90%;
+  max-width: 30rem
+}
+
+.title{
+  font-size: 2.5rem;
+}
+
+.change-due{
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: green;
+  font-weight: 900
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.cash{
+  width: 13rem;
+  text-align: center;
+}
+
+.purchase-btn{
+  width: 8rem;
+  background-color: rgb(200,150,50);
+  border-radius: 0.5rem;
+  transition: all 0.5s ease;
+}
+
+.purchase-btn:hover{
+  transform: translateY(-0.3rem)
+}
+
+.cash, .purchase-btn{
+  font-size: 1.3rem;
+  padding: 0.5rem;
+}
+
+.shop{
+  background-color: rgb(10, 150, 200);
+  margin: 2rem auto;
+  padding: 0.5rem;
+  width: 80%;
+  border-radius: 1rem;
+  border: solid 2px rgb(100, 200, 250)
+}
+
+.cid-title, .cost{
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.cost{
+  color: rgb(255,150,50);
+  font-style: italic;
+  text-decoration: underline;
+}
+
+.cash-in-drawer p{
+  margin-bottom: 0;
+}
