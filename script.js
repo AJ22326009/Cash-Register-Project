@@ -81,7 +81,7 @@ const changeChecker=(category, index)=>{
 let status='';
   if(change !==0){
     status='INSUFFICIENT_FUNDS';
-    changeDue.textContent=`Status: ${status}`;
+    changeDue.innerHTML=`Status: ${status}`;
     cid=cidCopy;
   }else if(change ===0){
     const left=cid.map(item => item[1]).reduce((acc, e)=>acc+e, 0)
@@ -98,7 +98,7 @@ let status='';
   function updateChangeDue(){
     changeDue.textContent=`Status: ${status}`;
     for(let i=0;i<changeArr.length;i++){
-      changeDue.textContent+=` ${changeArr[i]}`
+      changeDue.innerHTML+=`<br>${changeArr[i]}`
     }
   }
 })
